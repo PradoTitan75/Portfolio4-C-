@@ -1,0 +1,30 @@
+## C# / .NET ##
+bin/
+obj/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+## Visual Studio ##
+.vs/
+*.rsuser
+*.cache
+*.dbmdl
+*.dbproj.schemaview
+
+## NuGet ##
+*.nupkg
+*.snupkg
+**/packages/
+!**/packages/build/
+nuget.config
+
+## Publish ##
+**/publish/
+**/PublishScripts/
+
+## OS ##
+.DS_Store
+Thumbs.db
+Desktop.ini
